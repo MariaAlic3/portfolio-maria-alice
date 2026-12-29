@@ -110,6 +110,16 @@ export const projetos: Projeto[] = [
     },
   },
   {
+    titulo: 'finflow-lite: finanças com IA local',
+    problema:
+      'Um modelo de linguagem pequeno, rodando 100% local, errava as contas ao responder perguntas sobre transações financeiras.',
+    stack: ['Python', 'pandas', 'Langflow', 'Ollama'],
+    contribuicao:
+      'Implementei componentes customizados que calculam as agregações com pandas antes da chamada ao modelo e validam a resposta final, corrigindo erros de cálculo identificados em testes.',
+    emEquipe: false,
+    repositorio: 'https://github.com/MariaAlic3/finflow-lite',
+  },
+  {
     titulo: 'EduCultura: API',
     problema:
       'Oferecer dados sobre universidades com políticas afirmativas, personalidades negras e indígenas, museus e eventos culturais gratuitos para aplicações de inclusão social e cultural.',

@@ -157,7 +157,15 @@ Na ordem de exibição: primeiro os projetos com front-end, depois os demais. Ca
 - **Repositório:** https://github.com/MariaAlic3/Agente-FinAI--Dio
 - **Deploy:** não há (roda localmente)
 
-### 7. EduCultura: API
+### 7. finflow-lite: finanças com IA local
+
+- **Problema:** um modelo de linguagem pequeno, rodando 100% local, errava as contas ao responder perguntas sobre transações financeiras.
+- **Stack:** Python, pandas, Langflow, Ollama (llama3.2:1b local).
+- **O que eu fiz:** implementei componentes customizados que calculam as agregações com pandas antes da chamada ao modelo e validam a resposta final, corrigindo erros de cálculo identificados em testes.
+- **Repositório:** https://github.com/MariaAlic3/finflow-lite
+- **Deploy:** não há (roda localmente)
+
+### 8. EduCultura: API
 
 - **Problema:** oferecer dados abertos sobre universidades com políticas afirmativas, personalidades negras e indígenas, museus e eventos culturais gratuitos, para quem quer criar aplicações de inclusão social e cultural.
 - **Stack:** JavaScript, Node.js, Express, Nodemon, uuid.
@@ -165,7 +173,7 @@ Na ordem de exibição: primeiro os projetos com front-end, depois os demais. Ca
 - **Repositório:** https://github.com/MariaAlic3/EduCultura
 - **Deploy:** não há
 
-### 8. Plataforma de Doações para ONGs (projeto em equipe)
+### 9. Plataforma de Doações para ONGs (projeto em equipe)
 
 - **Problema:** ONGs têm dificuldade de arrecadar recursos de forma transparente e organizada. O sistema permite criar campanhas, receber doações financeiras ou materiais e publicar relatórios de transparência.
 - **Stack:** SQL, MySQL.
@@ -173,7 +181,7 @@ Na ordem de exibição: primeiro os projetos com front-end, depois os demais. Ca
 - **Repositório:** https://github.com/MariaAlic3/plataforma-doacoes-ongs
 - **Deploy:** não há
 
-### 9. Alere API (projeto em equipe)
+### 10. Alere API (projeto em equipe)
 
 - **Problema:** fornecer dados para uma aplicação front-end voltada à redução do desperdício de alimentos.
 - **Stack:** JavaScript, Node.js, Express, Nodemon, Prisma, Docusaurus, Swagger.
