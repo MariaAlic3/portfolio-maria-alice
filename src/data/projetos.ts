@@ -4,6 +4,7 @@ import educultura from '../assets/projetos/educultura.jpg';
 import redeSolidaria from '../assets/projetos/rede-solidaria.jpg';
 import agendaSalao from '../assets/projetos/agenda-salao.jpg';
 import hackathon from '../assets/projetos/hackathon.jpg';
+import finai from '../assets/projetos/finai.jpg';
 
 export interface Visualizacao {
   src: string;
@@ -75,13 +76,14 @@ export const projetos: Projeto[] = [
     titulo: 'Agenda do Salão',
     problema:
       'Salões de bairro anotam horários em caderno, o que gera clientes marcadas no mesmo horário, esquecimentos e dinheiro perdido. O sistema organiza a agenda do dia numa tela simples, que funciona no celular.',
-    stack: ['React', 'Vite', 'TypeScript'],
+    stack: ['React', 'Vite', 'TypeScript', 'Vercel'],
     contribuicao: 'Desenvolvi o sistema.',
     emEquipe: false,
     repositorio: 'https://github.com/MariaAlic3/meu-projeto-agendamento',
+    deploy: 'https://meu-projeto-agendamento-drab.vercel.app',
     visualizacao: {
       src: agendaSalao,
-      alt: 'Agenda do Salão com três agendamentos de exemplo e o formulário de novo agendamento.',
+      alt: 'Agenda do Salão, com os agendamentos do dia ao lado do formulário de novo agendamento.',
     },
   },
   {
@@ -115,5 +117,9 @@ export const projetos: Projeto[] = [
       'Construí o agente no desafio de Automação de Dados com IA (DIO + Afya + Programadores do Amanhã).',
     emEquipe: false,
     repositorio: 'https://github.com/MariaAlic3/Agente-FinAI--Dio',
+    visualizacao: {
+      src: finai,
+      alt: 'Chat do FinAI respondendo quanto um cliente fictício gastou com moradia.',
+    },
   },
 ];

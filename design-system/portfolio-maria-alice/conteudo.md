@@ -144,10 +144,10 @@ Na ordem de exibição. Cada projeto: problema, stack, o que eu fiz e links.
 ### 5. Agenda do Salão
 
 - **Problema:** salões de bairro anotam horários em caderno, o que gera clientes marcadas no mesmo horário, esquecimentos e dinheiro perdido. O sistema organiza a agenda do dia numa tela simples, que funciona no celular.
-- **Stack:** React, Vite, TypeScript. Sem backend: os dados ficam em JSON.
+- **Stack:** React, Vite, TypeScript. Sem backend: os dados ficam em JSON. Deploy na Vercel.
 - **O que eu fiz:** desenvolvi o sistema.
 - **Repositório:** https://github.com/MariaAlic3/meu-projeto-agendamento
-- **Deploy:** não há
+- **Deploy:** https://meu-projeto-agendamento-drab.vercel.app
 
 ### 6. Alere API (projeto em equipe)
 
