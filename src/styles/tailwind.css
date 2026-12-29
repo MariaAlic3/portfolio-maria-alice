@@ -1,0 +1,28 @@
+/*
+ * Tailwind para os componentes do shadcn/ui.
+ * Sem o preflight (reset), para não alterar as seções que usam CSS próprio.
+ * As utilidades ficam fora de @layer para vencerem o reset "*" do global.css.
+ */
+@layer theme;
+@import "tailwindcss/theme.css" layer(theme);
+@import "tailwindcss/utilities.css" source(none);
+/* Só os componentes são lidos em busca de classes. */
+@source "../components";
+
+/* Nomes do shadcn apontando para as variáveis de tokens.css. */
+@theme inline {
+  --color-background: var(--color-bg);
+  --color-foreground: var(--color-text);
+  --color-primary: var(--color-brand-strong);
+  --color-primary-foreground: var(--color-on-brand);
+  --color-secondary: var(--color-surface);
+  --color-secondary-foreground: var(--color-text);
+  --color-muted: var(--color-surface);
+  --color-muted-foreground: var(--color-text-muted);
+  --color-accent: var(--color-surface);
+  --color-accent-foreground: var(--color-text);
+  --color-destructive: var(--color-brand-strong);
+  --color-border: var(--color-line);
+  --color-input: var(--color-line);
+  --color-ring: var(--color-brand);
+}

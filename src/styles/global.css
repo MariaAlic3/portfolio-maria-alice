@@ -77,7 +77,7 @@ body{
     margin: 0 auto;
 }
 
-.flex{
+.sobre .flex{
     display: flex;
 }
 
@@ -137,7 +137,7 @@ section.sobre .flex{
 /*ATENÇÃO DEIXAR O HTML SEMANTICO*/
 @media screen and (max-width: 1020px){
 
-    .flex{
+    .sobre .flex{
         flex-direction: column;
     }
 

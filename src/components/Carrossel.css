@@ -1,26 +1,11 @@
-.carrossel-trilho {
-  position: relative; /* referência para o offsetLeft dos slides */
-  display: flex;
-  gap: var(--space-5);
-  overflow-x: auto;
-  scroll-snap-type: x mandatory;
-  scroll-behavior: smooth;
-  scrollbar-width: none;
-  list-style: none;
+/* Ajustes visuais sobre o carrossel do shadcn/ui, usando os tokens do site. */
+.carrossel {
   border-radius: var(--radius-md);
 }
 
-.carrossel-trilho:focus-visible {
+.carrossel:focus-visible {
   outline: var(--border-thick) solid var(--color-brand);
   outline-offset: var(--space-1);
-}
-
-.carrossel-slide {
-  display: flex;
-  flex: 0 0 100%;
-  min-width: 0;
-  scroll-snap-align: start;
-  scroll-snap-stop: always;
 }
 
 .carrossel-controles {
@@ -31,7 +16,7 @@
   margin-top: var(--space-5);
 }
 
-.carrossel-botao {
+.carrossel-controles .carrossel-botao {
   width: var(--space-7);
   height: var(--space-7);
   border: var(--border-thin) solid var(--color-line);
@@ -43,19 +28,17 @@
 }
 
 /* Anula o hover global de button (global.css). */
-.carrossel-botao:hover {
+.carrossel-controles .carrossel-botao:hover {
   border-color: var(--color-brand);
   box-shadow: none;
   transform: none;
 }
 
-.carrossel-botao:focus-visible {
-  outline: none;
+.carrossel-controles .carrossel-botao:focus-visible {
   box-shadow: var(--focus-ring);
 }
 
-/* aria-disabled em vez de disabled: o foco do teclado não se perde no fim da lista. */
-.carrossel-botao[aria-disabled="true"] {
+.carrossel-controles .carrossel-botao[aria-disabled="true"] {
   border-color: var(--color-line);
   opacity: 0.4;
   cursor: default;
@@ -65,10 +48,4 @@
   min-width: 6ch;
   text-align: center;
   color: var(--color-text-muted);
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .carrossel-trilho {
-    scroll-behavior: auto;
-  }
 }
