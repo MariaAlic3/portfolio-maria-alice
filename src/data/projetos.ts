@@ -56,16 +56,6 @@ export const projetos: Projeto[] = [
     deploy: 'https://educultura-frontend-rj9h.vercel.app/',
   },
   {
-    titulo: 'EduCultura: API',
-    problema:
-      'Oferecer dados sobre universidades com políticas afirmativas, personalidades negras e indígenas, museus e eventos culturais gratuitos para aplicações de inclusão social e cultural.',
-    stack: ['JavaScript', 'Node.js', 'Express', 'Nodemon', 'uuid'],
-    contribuicao:
-      'Análise de requisitos, desenvolvimento dos endpoints REST e organização da estrutura da aplicação, priorizando a qualidade e a facilidade de uso da API.',
-    emEquipe: false,
-    repositorio: 'https://github.com/MariaAlic3/EduCultura',
-  },
-  {
     titulo: 'Rede Solidária',
     problema: 'Conectar pessoas que desejam ajudar com aquelas que precisam de apoio.',
     stack: ['Next.js', 'React', 'TypeScript', 'Tailwind CSS', 'ESLint', 'Prettier', 'Husky'],
@@ -77,16 +67,6 @@ export const projetos: Projeto[] = [
       alt: 'Página inicial da Rede Solidária, com chamada para doação e números de impacto.',
     },
     deploy: 'https://rede-solidaria-front-end-a4w4.vercel.app/',
-  },
-  {
-    titulo: 'Plataforma de Doações para ONGs',
-    problema:
-      'ONGs têm dificuldade de arrecadar recursos de forma transparente e organizada. O sistema permite criar campanhas, receber doações e publicar relatórios de transparência.',
-    stack: ['SQL', 'MySQL'],
-    contribuicao:
-      'Criei e adicionei o diagrama do projeto e o diagrama entidade-relacionamento (ER), além de tabelas e consultas SQL.',
-    emEquipe: true,
-    repositorio: 'https://github.com/MariaAlic3/plataforma-doacoes-ongs',
   },
   {
     titulo: 'Agenda do Salão',
@@ -101,15 +81,6 @@ export const projetos: Projeto[] = [
       src: agendaSalao,
       alt: 'Agenda do Salão, com os agendamentos do dia ao lado do formulário de novo agendamento.',
     },
-  },
-  {
-    titulo: 'Alere API',
-    problema:
-      'Fornecer dados para uma aplicação front-end voltada à redução do desperdício de alimentos.',
-    stack: ['JavaScript', 'Node.js', 'Express', 'Prisma', 'Docusaurus', 'Swagger'],
-    contribuicao: 'Documentação da API com Docusaurus e o arquivo "doacoes" da API.',
-    emEquipe: true,
-    repositorio: 'https://github.com/MariaAlic3/squad8_alere',
   },
   {
     titulo: 'Hackathon: A Importância da História Afro-Brasileira',
@@ -137,5 +108,34 @@ export const projetos: Projeto[] = [
       src: finai,
       alt: 'Chat do FinAI respondendo quanto um cliente fictício gastou com moradia.',
     },
+  },
+  {
+    titulo: 'EduCultura: API',
+    problema:
+      'Oferecer dados sobre universidades com políticas afirmativas, personalidades negras e indígenas, museus e eventos culturais gratuitos para aplicações de inclusão social e cultural.',
+    stack: ['JavaScript', 'Node.js', 'Express', 'Nodemon', 'uuid'],
+    contribuicao:
+      'Análise de requisitos, desenvolvimento dos endpoints REST e organização da estrutura da aplicação, priorizando a qualidade e a facilidade de uso da API.',
+    emEquipe: false,
+    repositorio: 'https://github.com/MariaAlic3/EduCultura',
+  },
+  {
+    titulo: 'Plataforma de Doações para ONGs',
+    problema:
+      'ONGs têm dificuldade de arrecadar recursos de forma transparente e organizada. O sistema permite criar campanhas, receber doações e publicar relatórios de transparência.',
+    stack: ['SQL', 'MySQL'],
+    contribuicao:
+      'Criei e adicionei o diagrama do projeto e o diagrama entidade-relacionamento (ER), além de tabelas e consultas SQL.',
+    emEquipe: true,
+    repositorio: 'https://github.com/MariaAlic3/plataforma-doacoes-ongs',
+  },
+  {
+    titulo: 'Alere API',
+    problema:
+      'Fornecer dados para uma aplicação front-end voltada à redução do desperdício de alimentos.',
+    stack: ['JavaScript', 'Node.js', 'Express', 'Prisma', 'Docusaurus', 'Swagger'],
+    contribuicao: 'Documentação da API com Docusaurus e o arquivo "doacoes" da API.',
+    emEquipe: true,
+    repositorio: 'https://github.com/MariaAlic3/squad8_alere',
   },
 ];

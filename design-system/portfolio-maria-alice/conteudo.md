@@ -107,7 +107,7 @@ Sem barras de porcentagem. Fonte: [C] currículo, [G] GitHub.
 
 ## 3. Projetos
 
-Na ordem de exibição. Cada projeto: problema, stack, o que eu fiz e links.
+Na ordem de exibição: primeiro os projetos com front-end, depois os demais. Cada projeto: problema, stack, o que eu fiz e links.
 
 ### 1. Foca: plataforma de estudos (projeto em equipe)
 
@@ -125,15 +125,7 @@ Na ordem de exibição. Cada projeto: problema, stack, o que eu fiz e links.
 - **Repositório:** https://github.com/MariaAlic3/educultura_frontend
 - **Deploy:** https://educultura-frontend-rj9h.vercel.app/
 
-### 3. EduCultura: API
-
-- **Problema:** oferecer dados abertos sobre universidades com políticas afirmativas, personalidades negras e indígenas, museus e eventos culturais gratuitos, para quem quer criar aplicações de inclusão social e cultural.
-- **Stack:** JavaScript, Node.js, Express, Nodemon, uuid.
-- **O que eu fiz:** análise de requisitos, desenvolvimento dos endpoints REST e organização da estrutura da aplicação, priorizando a qualidade e a facilidade de uso da API. Mini projeto do Módulo 4 do Programadores do Amanhã.
-- **Repositório:** https://github.com/MariaAlic3/EduCultura
-- **Deploy:** não há
-
-### 4. Rede Solidária (projeto em equipe)
+### 3. Rede Solidária (projeto em equipe)
 
 - **Problema:** conectar pessoas que desejam ajudar com aquelas que precisam de apoio.
 - **Stack:** Next.js, React, TypeScript, Tailwind CSS, ESLint, Prettier, Husky. Deploy na Vercel.
@@ -141,15 +133,7 @@ Na ordem de exibição. Cada projeto: problema, stack, o que eu fiz e links.
 - **Repositório:** https://github.com/MariaAlic3/Rede-Solidaria-FrontEnd
 - **Deploy:** https://rede-solidaria-front-end-a4w4.vercel.app/
 
-### 5. Plataforma de Doações para ONGs (projeto em equipe)
-
-- **Problema:** ONGs têm dificuldade de arrecadar recursos de forma transparente e organizada. O sistema permite criar campanhas, receber doações financeiras ou materiais e publicar relatórios de transparência.
-- **Stack:** SQL, MySQL.
-- **O que eu fiz:** criei e adicionei o diagrama do projeto e o diagrama entidade-relacionamento (ER), além de criar tabelas e consultas SQL. Projeto final de Banco de Dados, em equipe de 7 pessoas.
-- **Repositório:** https://github.com/MariaAlic3/plataforma-doacoes-ongs
-- **Deploy:** não há
-
-### 6. Agenda do Salão
+### 4. Agenda do Salão
 
 - **Problema:** salões de bairro anotam horários em caderno, o que gera clientes marcadas no mesmo horário, esquecimentos e dinheiro perdido. O sistema organiza a agenda do dia numa tela simples, que funciona no celular.
 - **Stack:** React, Vite, TypeScript. Sem backend: os dados ficam em JSON. Deploy na Vercel.
@@ -157,15 +141,7 @@ Na ordem de exibição. Cada projeto: problema, stack, o que eu fiz e links.
 - **Repositório:** https://github.com/MariaAlic3/meu-projeto-agendamento
 - **Deploy:** https://meu-projeto-agendamento-drab.vercel.app
 
-### 7. Alere API (projeto em equipe)
-
-- **Problema:** fornecer dados para uma aplicação front-end voltada à redução do desperdício de alimentos.
-- **Stack:** JavaScript, Node.js, Express, Nodemon, Prisma, Docusaurus, Swagger.
-- **O que eu fiz:** documentação da API com Docusaurus e o arquivo "doacoes" da API.
-- **Repositório:** https://github.com/MariaAlic3/squad8_alere
-- **Deploy:** não há
-
-### 8. Hackathon: A Importância da História Afro-Brasileira e Como Nos Afeta (projeto em equipe)
+### 5. Hackathon: A Importância da História Afro-Brasileira e Como Nos Afeta (projeto em equipe)
 
 - **Problema:** refletir sobre a relevância da história afro-brasileira na sociedade e como ela impacta a cultura, a identidade e as relações sociais. Site de 4 páginas, criado no formato hackathon como encerramento do ciclo de HTML, CSS e JavaScript.
 - **Stack:** HTML, CSS, JavaScript.
@@ -173,13 +149,37 @@ Na ordem de exibição. Cada projeto: problema, stack, o que eu fiz e links.
 - **Repositório:** https://github.com/MariaAlic3/Hackathon
 - **Deploy:** não há
 
-### 9. FinAI: Mentor Financeiro com IA Generativa Local
+### 6. FinAI: Mentor Financeiro com IA Generativa Local
 
 - **Problema:** muitas pessoas abandonam o planejamento financeiro por causa de interfaces complexas ou abordagens punitivas. O FinAI atua como um mentor financeiro empático, rodando um modelo de linguagem 100% local para preservar a privacidade dos dados.
 - **Stack:** Python, Streamlit, Pandas, JSON, Ollama (modelo gpt-oss local).
 - **O que eu fiz:** construí o agente como parte do desafio prático de Automação de Dados com IA (DIO + Afya + Programadores do Amanhã).
 - **Repositório:** https://github.com/MariaAlic3/Agente-FinAI--Dio
 - **Deploy:** não há (roda localmente)
+
+### 7. EduCultura: API
+
+- **Problema:** oferecer dados abertos sobre universidades com políticas afirmativas, personalidades negras e indígenas, museus e eventos culturais gratuitos, para quem quer criar aplicações de inclusão social e cultural.
+- **Stack:** JavaScript, Node.js, Express, Nodemon, uuid.
+- **O que eu fiz:** análise de requisitos, desenvolvimento dos endpoints REST e organização da estrutura da aplicação, priorizando a qualidade e a facilidade de uso da API. Mini projeto do Módulo 4 do Programadores do Amanhã.
+- **Repositório:** https://github.com/MariaAlic3/EduCultura
+- **Deploy:** não há
+
+### 8. Plataforma de Doações para ONGs (projeto em equipe)
+
+- **Problema:** ONGs têm dificuldade de arrecadar recursos de forma transparente e organizada. O sistema permite criar campanhas, receber doações financeiras ou materiais e publicar relatórios de transparência.
+- **Stack:** SQL, MySQL.
+- **O que eu fiz:** criei e adicionei o diagrama do projeto e o diagrama entidade-relacionamento (ER), além de criar tabelas e consultas SQL. Projeto final de Banco de Dados, em equipe de 7 pessoas.
+- **Repositório:** https://github.com/MariaAlic3/plataforma-doacoes-ongs
+- **Deploy:** não há
+
+### 9. Alere API (projeto em equipe)
+
+- **Problema:** fornecer dados para uma aplicação front-end voltada à redução do desperdício de alimentos.
+- **Stack:** JavaScript, Node.js, Express, Nodemon, Prisma, Docusaurus, Swagger.
+- **O que eu fiz:** documentação da API com Docusaurus e o arquivo "doacoes" da API.
+- **Repositório:** https://github.com/MariaAlic3/squad8_alere
+- **Deploy:** não há
 
 ### Em avaliação
 
