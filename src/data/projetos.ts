@@ -1,5 +1,6 @@
 // Fonte: design-system/portfolio-maria-alice/conteudo.md (seção 3. Projetos)
 
+import foca from '../assets/projetos/foca.jpg';
 import educultura from '../assets/projetos/educultura.jpg';
 import redeSolidaria from '../assets/projetos/rede-solidaria.jpg';
 import agendaSalao from '../assets/projetos/agenda-salao.jpg';
@@ -24,6 +25,21 @@ export interface Projeto {
 }
 
 export const projetos: Projeto[] = [
+  {
+    titulo: 'Foca: plataforma de estudos',
+    problema:
+      'Quem concilia estudo com trabalho ou estágio perde parte do pouco tempo que tem só para se organizar. O Foca reúne tarefas, timer de foco, materiais e agentes de IA num só lugar.',
+    stack: ['React', 'TypeScript', 'Tailwind CSS', 'shadcn/ui', 'Express', 'Prisma', 'PostgreSQL', 'Google Gemini'],
+    contribuicao:
+      'Fiquei com os materiais (texto, PDF e áudio), a busca nos materiais, os resumos e o Agente de Conteúdos.',
+    emEquipe: true,
+    repositorio: 'https://github.com/MariaAlic3/foca',
+    deploy: 'https://foca-plataforma-de-estudo.vercel.app',
+    visualizacao: {
+      src: foca,
+      alt: 'Tela inicial do Foca, com as tarefas do dia, o timer de foco, a semana e o último resumo.',
+    },
+  },
   {
     titulo: 'EduCultura: front-end',
     problema:
