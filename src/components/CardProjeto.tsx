@@ -5,33 +5,48 @@ interface CardProjetoProps {
 }
 
 export default function CardProjeto({ projeto }: CardProjetoProps) {
+  const { visualizacao } = projeto;
+
   return (
-    <article className="card-projeto">
-      <h3>{projeto.titulo}</h3>
-      {projeto.emEquipe && <p className="card-projeto-equipe">Projeto em equipe</p>}
+    <article className={visualizacao ? 'card-projeto card-projeto-visual' : 'card-projeto'}>
+      {visualizacao && (
+        <img
+          className="card-projeto-imagem"
+          src={visualizacao.src}
+          alt={visualizacao.alt}
+          width={960}
+          height={600}
+          loading="lazy"
+        />
+      )}
 
-      <p className="card-projeto-problema">{projeto.problema}</p>
+      <div className="card-projeto-texto">
+        <h3>{projeto.titulo}</h3>
+        {projeto.emEquipe && <p className="card-projeto-equipe">Projeto em equipe</p>}
 
-      <h4>O que eu fiz</h4>
-      <p>{projeto.contribuicao}</p>
+        <p className="card-projeto-problema">{projeto.problema}</p>
 
-      <ul className="etiquetas" aria-label="Tecnologias">
-        {projeto.stack.map((tecnologia) => (
-          <li key={tecnologia} className="etiqueta">
-            {tecnologia}
-          </li>
-        ))}
-      </ul>
+        <h4>O que eu fiz</h4>
+        <p>{projeto.contribuicao}</p>
 
-      <div className="card-projeto-links">
-        <a href={projeto.repositorio} target="_blank" rel="noreferrer">
-          <i className="bi bi-github" aria-hidden="true"></i> Repositório
-        </a>
-        {projeto.deploy && (
-          <a href={projeto.deploy} target="_blank" rel="noreferrer">
-            <i className="bi bi-box-arrow-up-right" aria-hidden="true"></i> Ver online
+        <ul className="etiquetas" aria-label="Tecnologias">
+          {projeto.stack.map((tecnologia) => (
+            <li key={tecnologia} className="etiqueta">
+              {tecnologia}
+            </li>
+          ))}
+        </ul>
+
+        <div className="card-projeto-links">
+          <a href={projeto.repositorio} target="_blank" rel="noreferrer">
+            <i className="bi bi-github" aria-hidden="true"></i> Repositório
           </a>
-        )}
+          {projeto.deploy && (
+            <a href={projeto.deploy} target="_blank" rel="noreferrer">
+              <i className="bi bi-box-arrow-up-right" aria-hidden="true"></i> Ver online
+            </a>
+          )}
+        </div>
       </div>
     </article>
   );

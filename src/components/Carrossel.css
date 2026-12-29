@@ -1,0 +1,74 @@
+.carrossel-trilho {
+  position: relative; /* referência para o offsetLeft dos slides */
+  display: flex;
+  gap: var(--space-5);
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  scrollbar-width: none;
+  list-style: none;
+  border-radius: var(--radius-md);
+}
+
+.carrossel-trilho:focus-visible {
+  outline: var(--border-thick) solid var(--color-brand);
+  outline-offset: var(--space-1);
+}
+
+.carrossel-slide {
+  display: flex;
+  flex: 0 0 100%;
+  min-width: 0;
+  scroll-snap-align: start;
+  scroll-snap-stop: always;
+}
+
+.carrossel-controles {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-5);
+  margin-top: var(--space-5);
+}
+
+.carrossel-botao {
+  width: var(--space-7);
+  height: var(--space-7);
+  border: var(--border-thin) solid var(--color-line);
+  border-radius: var(--radius-pill);
+  background-color: var(--color-surface);
+  color: var(--color-text);
+  font-size: var(--text-md);
+  cursor: pointer;
+}
+
+/* Anula o hover global de button (global.css). */
+.carrossel-botao:hover {
+  border-color: var(--color-brand);
+  box-shadow: none;
+  transform: none;
+}
+
+.carrossel-botao:focus-visible {
+  outline: none;
+  box-shadow: var(--focus-ring);
+}
+
+/* aria-disabled em vez de disabled: o foco do teclado não se perde no fim da lista. */
+.carrossel-botao[aria-disabled="true"] {
+  border-color: var(--color-line);
+  opacity: 0.4;
+  cursor: default;
+}
+
+.carrossel-posicao {
+  min-width: 6ch;
+  text-align: center;
+  color: var(--color-text-muted);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .carrossel-trilho {
+    scroll-behavior: auto;
+  }
+}

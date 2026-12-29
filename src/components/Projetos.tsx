@@ -1,4 +1,5 @@
 import { projetos } from '../data/projetos';
+import Carrossel from './Carrossel';
 import CardProjeto from './CardProjeto';
 import './Projetos.css';
 
@@ -11,11 +12,11 @@ export default function Projetos() {
           Projetos que desenvolvi sozinha ou em equipe, com o problema que cada um resolve e a minha parte.
         </p>
 
-        <div className="projetos-lista">
+        <Carrossel rotulo="Projetos">
           {projetos.map((projeto) => (
             <CardProjeto key={projeto.repositorio} projeto={projeto} />
           ))}
-        </div>
+        </Carrossel>
       </div>
     </section>
   );

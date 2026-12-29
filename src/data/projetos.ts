@@ -1,5 +1,15 @@
 // Fonte: design-system/portfolio-maria-alice/conteudo.md (seção 3. Projetos)
 
+import educultura from '../assets/projetos/educultura.jpg';
+import redeSolidaria from '../assets/projetos/rede-solidaria.jpg';
+import agendaSalao from '../assets/projetos/agenda-salao.jpg';
+import hackathon from '../assets/projetos/hackathon.jpg';
+
+export interface Visualizacao {
+  src: string;
+  alt: string;
+}
+
 export interface Projeto {
   titulo: string;
   problema: string;
@@ -8,6 +18,8 @@ export interface Projeto {
   emEquipe: boolean;
   repositorio: string;
   deploy?: string;
+  // Captura de tela, só para projetos com interface.
+  visualizacao?: Visualizacao;
 }
 
 export const projetos: Projeto[] = [
@@ -20,6 +32,10 @@ export const projetos: Projeto[] = [
       'Desenvolvi o front-end: página inicial, cards de categorias, páginas por categoria com rotas dinâmicas, layout responsivo e integração com a API EduCultura.',
     emEquipe: false,
     repositorio: 'https://github.com/MariaAlic3/educultura_frontend',
+    visualizacao: {
+      src: educultura,
+      alt: 'Página inicial do EduCultura, com quatro cards de categorias culturais.',
+    },
     deploy: 'https://educultura-frontend-rj9h.vercel.app/',
   },
   {
@@ -39,6 +55,10 @@ export const projetos: Projeto[] = [
     contribuicao: 'Liderei a equipe e desenvolvi a página inicial.',
     emEquipe: true,
     repositorio: 'https://github.com/MariaAlic3/Rede-Solidaria-FrontEnd',
+    visualizacao: {
+      src: redeSolidaria,
+      alt: 'Página inicial da Rede Solidária, com chamada para doação e números de impacto.',
+    },
     deploy: 'https://rede-solidaria-front-end-a4w4.vercel.app/',
   },
   {
@@ -59,6 +79,10 @@ export const projetos: Projeto[] = [
     contribuicao: 'Desenvolvi o sistema.',
     emEquipe: false,
     repositorio: 'https://github.com/MariaAlic3/meu-projeto-agendamento',
+    visualizacao: {
+      src: agendaSalao,
+      alt: 'Agenda do Salão com três agendamentos de exemplo e o formulário de novo agendamento.',
+    },
   },
   {
     titulo: 'Alere API',
@@ -77,6 +101,10 @@ export const projetos: Projeto[] = [
     contribuicao: 'O CSS da página de reports.',
     emEquipe: true,
     repositorio: 'https://github.com/MariaAlic3/Hackathon',
+    visualizacao: {
+      src: hackathon,
+      alt: 'Página inicial do site do Hackathon sobre história afro-brasileira.',
+    },
   },
   {
     titulo: 'FinAI: mentor financeiro com IA',

@@ -1,18 +1,40 @@
-.projetos-lista {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(min(100%, 22rem), 1fr));
-  gap: var(--space-5);
-}
-
 .card-projeto {
-  display: flex;
-  flex-direction: column;
-  gap: var(--space-3);
-  padding: var(--space-6);
+  display: grid;
+  align-content: start;
+  width: 100%;
+  overflow: hidden;
   border: var(--border-thin) solid var(--color-line);
   border-radius: var(--radius-md);
   background-color: var(--color-surface);
   line-height: var(--leading-normal);
+}
+
+.card-projeto-texto {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  padding: var(--space-6);
+}
+
+.card-projeto-imagem {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 10;
+}
+
+/* A partir de 1024px: imagem ao lado do texto. */
+@media (min-width: 64rem) {
+  .card-projeto-visual {
+    grid-template-columns: 3fr 2fr;
+    align-content: stretch;
+  }
+
+  .card-projeto-visual .card-projeto-imagem {
+    align-self: center;
+    padding: var(--space-5);
+    border-radius: var(--radius-lg);
+  }
 }
 
 .card-projeto h3 {
@@ -42,7 +64,7 @@
   margin-top: var(--space-2);
 }
 
-/* Links ficam no rodapé do card, alinhados entre cards da mesma linha. */
+/* Links ficam no rodapé do card. */
 .card-projeto-links {
   display: flex;
   flex-wrap: wrap;

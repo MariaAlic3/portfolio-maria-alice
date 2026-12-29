@@ -233,3 +233,4 @@ Momentos de animação (somente estes):
 | Versão | Data | Resumo |
 |---|---|---|
 | 1 | 2026-11-04 | Primeira identidade do redesign. Direção "Noite Lilás", com a linha do tempo do "Diário de Bordo" no Sobre e o "Bloco Violeta" no Contato. Unifica os 5 roxos da v0 em tokens de marca, corrige o contraste dos botões (3,5:1 → 6,3:1) e troca a Poppins (nunca aplicada) por Bricolage Grotesque e Instrument Sans. Registra a paleta original como v0. |
+| 2 | 2026-12-29 | Projetos passa de grade de cards para carrossel (um projeto por vez, rolagem nativa, sem troca automática), com captura de tela nos projetos que têm interface. Paleta, fontes e espaçamentos não mudam. |
