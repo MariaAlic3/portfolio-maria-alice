@@ -25,9 +25,9 @@ export interface ConteudoInicio {
 
 export const inicio: ConteudoInicio = {
   nome: 'Maria Alice Barbosa',
-  cargo: 'Desenvolvedora front-end rumo ao full stack',
+  cargo: 'Desenvolvedora full stack',
   resumo:
-    'Formada em Desenvolvimento Web Full Stack pelo Programadores do Amanhã e estudante de Análise e Desenvolvimento de Sistemas. Experiência em aplicações web, APIs REST e ServiceNow.',
+    'Formada em Desenvolvimento Web Full Stack e IA Aplicada pelo Programadores do Amanhã, e estudante de Análise e Desenvolvimento de Sistemas. Experiência em aplicações web, IA, Automação de Dados com IA, APIs REST e ServiceNow.',
   foto: {
     src: perfil,
     alt: 'Foto de Maria Alice Barbosa, de cabelo cacheado e óculos.',
