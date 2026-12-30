@@ -15,9 +15,9 @@ export default function Sobre() {
             <h2>
               MUITO PRAZER, <span>SOU MARIA ALICE BARBOSA MIRANDA!</span>
             </h2>
-            <p>Sempre tive duvidas sobre como funcionavam os sites, hoje em dia eu mesma estou aprendendo passo a passo como criar e modificar um, através do Programadores do Amanhã.</p>
-            <p>Atualmente além de estar participando da PDA também estou concluindo o terceiro ano do ensino médio integrado ao curso de Administração no Instituto Federal da Bahia.</p>
-            <p>Futuramente pretendo me especializar em HTML,CSS e JavaScrip.</p>
+            <p>Concluí a formação em Desenvolvimento Web Full Stack e a especialização em IA Aplicada no Programadores do Amanhã, e hoje curso Análise e Desenvolvimento de Sistemas na UNINTER.</p>
+            <p>Trabalho com JavaScript, TypeScript, React, Next.js e Tailwind CSS no front-end; Node.js, Express, Prisma e bancos de dados SQL no back-end; e Python e IA generativa em projetos de inteligência artificial e automação. Também tenho certificação ServiceNow (CSA).</p>
+            <p>Gosto de resolver problemas: na Aoop Cloud Solutions, analisei requisitos e solucionei problemas técnicos em ServiceNow.</p>
             <div className="btn-social">
               {redesSociais.map((rede) => (
                 <a key={rede.link} href={rede.link}>

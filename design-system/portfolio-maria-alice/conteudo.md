@@ -19,7 +19,15 @@ Não publicar: telefone, cidade, endereço, documentos ou outros dados sensívei
 
 ### Apresentação
 
-Desenvolvedora front-end rumo ao full stack. Formada em Desenvolvimento Web Full Stack pelo Programadores do Amanhã e estudante de Análise e Desenvolvimento de Sistemas. Experiência em aplicações web, APIs REST e ServiceNow, com interesse em desenvolvimento de software, inteligência artificial e automação.
+**Hero:** Desenvolvedora full stack (texto em src/data/inicio.ts).
+
+**Sobre:**
+
+Concluí a formação em Desenvolvimento Web Full Stack e a especialização em IA Aplicada no Programadores do Amanhã, e hoje curso Análise e Desenvolvimento de Sistemas na UNINTER.
+
+Trabalho com JavaScript, TypeScript, React, Next.js e Tailwind CSS no front-end; Node.js, Express, Prisma e bancos de dados SQL no back-end; e Python e IA generativa em projetos de inteligência artificial e automação. Também tenho certificação ServiceNow (CSA).
+
+Gosto de resolver problemas: na Aoop Cloud Solutions, analisei requisitos e solucionei problemas técnicos em ServiceNow.
 
 Objetivo: estágio em desenvolvimento de software.
 
@@ -29,6 +37,7 @@ Objetivo: estágio em desenvolvimento de software.
 |---|---|---|---|
 | Tecnólogo em Análise e Desenvolvimento de Sistemas | UNINTER | 2.035 h | Previsão de conclusão em 2028 |
 | Formação em Desenvolvimento Web Full Stack | Programadores do Amanhã | 720 h | Concluído em 2025 |
+| Especialização em IA Aplicada | Programadores do Amanhã | não informada | Concluído |
 
 Na formação do Programadores do Amanhã: APIs REST com Node.js, aplicações web completas com front-end responsivo em React, projetos em squads, inglês e soft skills. Tecnologias: JavaScript, Node.js, Express, Sequelize, MySQL e React.
 
