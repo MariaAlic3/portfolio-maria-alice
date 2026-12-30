@@ -27,7 +27,7 @@ Concluí a formação em Desenvolvimento Web Full Stack e a especialização em 
 
 Trabalho com JavaScript, TypeScript, React, Next.js e Tailwind CSS no front-end; Node.js, Express, Prisma e bancos de dados SQL no back-end; e Python e IA generativa em projetos de inteligência artificial e automação. Também tenho certificação ServiceNow (CSA).
 
-Gosto de resolver problemas: na Aoop Cloud Solutions, analisei requisitos e solucionei problemas técnicos em ServiceNow.
+Gosto de resolver problemas: no finflow-lite, o modelo de IA local errava as contas sobre transações financeiras, então fiz o pandas calcular antes da chamada ao modelo e criei um validador para conferir a resposta final.
 
 Objetivo: estágio em desenvolvimento de software.
 
